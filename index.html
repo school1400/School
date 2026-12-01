@@ -989,7 +989,7 @@ e.preventDefault();
 const go=()=>{if(g.open)g.open=false;else{document.querySelectorAll('[data-tab="settings"] details.settings-group[open]').forEach(x=>{if(x!==g)x.open=false});g.open=true}};
 if(H.pending())H.askPending(go);else go()},true);
 // promotional strip above the bottom bar
-const ADS=['مدرسه‌یار؛ مدیریت مالی مدارس غیرانتفاعی','ساختار مدرسه، دانش‌آموزان، شهریه و اقساط در یک برنامه','گزارش PDF و اکسل از درآمد و هزینه‌ها','اطلاعات شما رمزنگاری می‌شود و فقط روی دستگاه خودتان می‌ماند','سازنده و برنامه‌نویس: MORAD_DARVISHPOR','پشتیبانی و دریافت اشتراک: 09361239027'];
+const ADS=['مدرسه‌یار؛ مدیریت مالی مدارس غیرانتفاعی','ساختار مدرسه، دانش‌آموزان، شهریه و اقساط در یک برنامه','گزارش PDF و اکسل از درآمد و هزینه‌ها','اطلاعات شما رمزنگاری می‌شود و فقط روی دستگاه خودتان می‌ماند','برنامه نویس و برنامه‌نویس: MORAD_DARVISHPOR','پشتیبانی و دریافت اشتراک: 09361239027'];
 function ticker(){const d=document.createElement('div');d.className='hxtkw';const one='<span class="hxtk1">'+ADS.map(t=>'<b>'+t+'</b>').join('<i>◆</i>')+'<i>◆</i></span>';d.innerHTML='<div class="hxtkl">مدرسه‌یار</div><div class="hxtkv"><div class="hxtkt">'+one+one+'</div></div>';return d}
 
 })();
